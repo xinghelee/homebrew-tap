@@ -1,6 +1,6 @@
 cask "berth" do
-  version "1.9.19"
-  sha256 "6e67cc19a7b0170f92361d31ba3c2cf6cb7304c70065696fd2ab8bb052e32351"
+  version "1.9.20"
+  sha256 "7a46fc812554941d95734ebf0154ad4600ea8b479c2e423a71a45df67fbcfd8a"
 
   url "https://github.com/xinghelee/Berth/releases/download/v#{version}/Berth-#{version}.dmg"
   name "Berth"
