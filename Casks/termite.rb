@@ -1,6 +1,6 @@
 cask "termite" do
-  version "2.4.1"
-  sha256 "1bca02b42e663545cf00c1e18ec61f9dd805e1f8d3d6f0ae63b4db409b56787c"
+  version "2.4.2"
+  sha256 "c79e8e958dbc8f6ec24213c8aeb94acc12e3428a465eb00e18f8ee8238e354bb"
 
   url "https://github.com/xinghelee/Termite/releases/download/v#{version}/Termite-#{version}.dmg"
   name "Termite"
